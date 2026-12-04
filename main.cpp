@@ -32,18 +32,36 @@ void divisor_count() {
     (void)count;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int bright_ripple();
-extern "C" void hidden_kite();
-extern "C" void lucid_harbor();
-extern "C" void quiet_lantern();
+extern "C" void vivid_lantern();
+extern "C" void lucid_lantern();
+extern "C" void serene_lantern();
 
 int main() {
     shift_right();
     sum_range();
     vector_reverse();
     divisor_count();
-    hidden_kite();
-    lucid_harbor();
-    quiet_lantern();
+    bit_flip();
+    reverse_digits();
+    vivid_lantern();
+    lucid_lantern();
+    serene_lantern();
     return bright_ripple();
 }
